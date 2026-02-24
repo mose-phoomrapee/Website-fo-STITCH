@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+Thai:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Thai", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Plus Jakarta Sans", "Noto Sans Thai", sans-serif;
+
+  --color-primary: #1392ec;
+  --color-primary-dark: #0f7bc2;
+  --color-background-light: #f6f7f8;
+  --color-text-main: #111518;
+  --color-text-muted: #617989;
+}
+
+@layer base {
+  body {
+    @apply bg-background-light text-text-main font-sans antialiased;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
